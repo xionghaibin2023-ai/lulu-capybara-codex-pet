@@ -12,11 +12,11 @@
 
 ### Petdex
 
-Petdex 提交正在等待审核。审核通过后，这里会更新为最终的一条命令安装方式。当前请使用 GitHub Release 手动安装。
+Petdex 发布准备中。审核通过后，这里会更新为最终的一条命令安装方式。当前请使用 GitHub Release 手动安装。
 
 ### GitHub Release：Windows
 
-1. 从本仓库的 Releases 页面下载 `lulu-capybara-v1.0.0.zip`。
+1. 从 [噜噜 v1.0.0 Release](https://github.com/xionghaibin2023-ai/lulu-capybara-codex-pet/releases/tag/v1.0.0) 下载 `lulu-capybara-v1.0.0.zip`。
 2. 在下载目录打开 PowerShell，运行：
 
 ```powershell
@@ -25,7 +25,7 @@ Expand-Archive .\lulu-capybara-v1.0.0.zip -DestinationPath "$env:USERPROFILE\.co
 
 ### GitHub Release：macOS / Linux
 
-1. 下载 `lulu-capybara-v1.0.0.zip`。
+1. 从 [噜噜 v1.0.0 Release](https://github.com/xionghaibin2023-ai/lulu-capybara-codex-pet/releases/tag/v1.0.0) 下载 `lulu-capybara-v1.0.0.zip`。
 2. 在下载目录运行：
 
 ```bash
