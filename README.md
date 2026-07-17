@@ -12,7 +12,7 @@
 
 ### Petdex
 
-Petdex 发布准备中。审核通过后，这里会更新为最终的一条命令安装方式。当前请使用 GitHub Release 手动安装。
+Petdex 发布准备中，人工收录请求正在 [crafter-station/petdex#568](https://github.com/crafter-station/petdex/issues/568) 跟踪。审核通过后，这里会更新为最终的一条命令安装方式。当前请使用 GitHub Release 手动安装。
 
 ### GitHub Release：Windows
 
