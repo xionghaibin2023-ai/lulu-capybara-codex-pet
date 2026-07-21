@@ -12,7 +12,13 @@
 
 ### Petdex
 
-Petdex 发布准备中，人工收录请求正在 [crafter-station/petdex#568](https://github.com/crafter-station/petdex/issues/568) 跟踪。审核通过后，这里会更新为最终的一条命令安装方式。当前请使用 GitHub Release 手动安装。
+噜噜已经通过 Petdex 审核，公开 slug 为 `lulu-capybara-6`。查看[噜噜的 Petdex 页面](https://petdex.dev/pets/lulu-capybara-6)。
+
+```powershell
+npx petdex@latest install lulu-capybara-6
+```
+
+> 同步提示（2026-07-21）：公开页面和宠物文件已经上线，但 Petdex CLI 使用的 `/api/manifest` 暂未收录该 slug。如果命令返回 `No pets matched`，请先使用下面的 GitHub Release 手动安装并稍后重试；不要重复提交宠物。
 
 ### GitHub Release：Windows
 
